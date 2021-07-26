@@ -4,4 +4,4 @@ Welcome to the meetingbook wiki!
 
 [Administrator-Panel-Design](https://github.com/meetingbook/meetingbook/wiki/Administrator-Panel-CLI-Design)
 
-[system design](/Calendar---system-design)
+[system design](Calendar---system-design)
