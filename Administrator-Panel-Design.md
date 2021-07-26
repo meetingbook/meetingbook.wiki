@@ -100,16 +100,16 @@ Email админа
 
 
 Реализация:
-База данных
-Ddl (определение таблицы, CREATE запросы)
-Парсер командной строки:
-https://docs.python.org/3/howto/argparse.html
-Скелет, который обрабатывает параметры и запускает соответствующую функцию
-Сами функции
-Add_interval
-Delete_interval
-Get_slots
-Соответствующие INSERT / DELETE / SELECT запросы
+* База данных
+  * Ddl (определение таблицы, CREATE запросы)
+* Парсер командной строки:
+  * https://docs.python.org/3/howto/argparse.html
+  * Скелет, который обрабатывает параметры и запускает соответствующую функцию
+* Сами функции
+  * Add_interval
+  * Delete_interval
+  * Get_slots
+* Соответствующие INSERT / DELETE / SELECT запросы
 
 
 
