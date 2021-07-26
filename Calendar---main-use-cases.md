@@ -75,3 +75,4 @@ same as (6) but sync is automatic (scheduled?)
 
 # Links
 * req analysis - http://www.cs.virginia.edu/~horton/cs3205/cs3205-5-user-req-analysis2-s17.pdf
+* https://homes.cs.washington.edu/~rjust/courses/2021Spring/CSE403/2021_04_07.pdf
