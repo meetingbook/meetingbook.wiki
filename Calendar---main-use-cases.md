@@ -41,6 +41,24 @@ TODO: ппродумать, что происходит, если отправк
 Уведомление должно быть совместимо с google calendar.
 
 
+## Use case 4 - admin - change password
+
+админ может изменить пароль
+
+
+## Use case 5 - admin - deactivate/reactivate guest link
+
+админ может деактивировать или активировать заново ссылку для гостя.
+
+
+## Use case 6 - admin - import slots from google/outlook calendar
+
+админ может ввести public ссылку на свой gmail/outlook calendar, ввести название ивента. система анализирует ивенты в каендаре, находит все, которые совпадают с заданным именем и добавляет свободные слоты на соответствующее время.
+
+## Use case 6b - admin - sync slots from google/outlook calendar
+
+same as (6) but sync is automatic (scheduled?)
+
 
 
 
