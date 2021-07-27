@@ -100,5 +100,6 @@ same as (6) but sync is automatic (scheduled?)
 Админ заходит в систему и может отправить приглашение в один из предложенных слотов всем проголосовавшим. 
 
 # Links
+* https://dannorth.net/whats-in-a-story/ 
 * req analysis - http://www.cs.virginia.edu/~horton/cs3205/cs3205-5-user-req-analysis2-s17.pdf
 * https://homes.cs.washington.edu/~rjust/courses/2021Spring/CSE403/2021_04_07.pdf
