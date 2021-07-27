@@ -1,14 +1,55 @@
-# Пользователи:
-* Admin (владелец календаря)
-* Гости (кто бронирует)
+# Actors:
+- Admin (calendar creator)
+- Guest (someone who makes an appointment)
 
-# Сценарии
+# Story 1 – Admin Logins to the Appo Calendar
 
-## Use case 0 - admin login
+### Narrative:
 
-Админ заходит на сайт, выдается форма авторизации. Админ вводит имя, пароль. Если пароль верный отображается страница менеджмента календаря.
-Админ может разлогиниться. Тогда ему снова недоступна страница менеджмента календаря. 
+**As an** admin <br>
+**I want to be able to** login to my Appo Calendar account <br>
+**So that** I can manage my availabilities in calendar <br>
 
+### Acceptance Criteria:
+
+#### Scenario 1: Successful login
+
+**Given** Admin enters a valid email address <br>
+  **And** Admin enters a valid password <br>
+  **And** email and password match <br>
+**When**  Admin clicks Login button <br>
+**Then**  Admin should be logged in to the admin panel <br>
+  **And** Admin see a message about successful login
+
+#### Scenario 2: Failed login
+
+**Given** Admin enters a invalid email address
+  **Or** Admin enters a invalid password <br>
+  **And** Email and password don't match <br>
+**When**  Admin clicks Login button <br>
+**Then**  Admin should **not** be logged in <br>
+  **And** Admin see a error message
+
+
+# Story 2 – Admin Logout from the Appo Calendar
+
+### Narrative:
+
+**As an** admin <br>
+**I want to be able to** logout from my Appo Calendar account <br>
+**So that** I can finish my work with the system <br>
+
+### Acceptance Criteria:
+
+#### Scenario 1: Successful logout
+
+**Given** Admin is logged in <br>
+**When**  Admin clicks Logout button <br>
+**Or** Admin uses logout CLI function <br>
+**Then**  Admin should be logged out from the admin panel <br>
+**And** Admin  cannot manage her calendar
+
+<!--
 ## Use case 1 - admin calendar management
 
 Пред-условия: админ залогинился.
@@ -98,6 +139,7 @@ same as (6) but sync is automatic (scheduled?)
 ## Use case 103 - event broadcasting
 
 Админ заходит в систему и может отправить приглашение в один из предложенных слотов всем проголосовавшим. 
+-->
 
 # Links
 * https://dannorth.net/whats-in-a-story/ 
