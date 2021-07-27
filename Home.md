@@ -1,7 +1,7 @@
 Welcome to the meetingbook wiki!
 
-[User Stories](https://github.com/meetingbook/meetingbook/wiki/Calendar---main-use-cases)
+[User Stories](https://github.com/meetingbook/meetingbook/wiki/Appo-Calendar-User-Stories)
 
 [Administrator Panel Design](https://github.com/meetingbook/meetingbook/wiki/Administrator-Panel-CLI-Design)
 
-[System Design](Calendar---system-design)
+[System Design](https://github.com/meetingbook/meetingbook/wiki/Calendar---system-design)
