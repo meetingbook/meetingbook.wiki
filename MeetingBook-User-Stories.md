@@ -2,12 +2,12 @@
 - Admin (calendar creator)
 - Guest (someone who makes an appointment)
 
-# Story 1 – Admin Logins to the Appo Calendar
+# Story 1 – Admin Logins to the MeetingBook
 
 ### Narrative:
 
 **As an** admin <br>
-**I want to be able to** login to my Appo Calendar account <br>
+**I want to be able to** login to my MeetingBook account <br>
 **So that** I can manage my availabilities in calendar <br>
 
 ### Acceptance Criteria:
@@ -31,12 +31,12 @@
   **And** Admin see a error message
 
 
-# Story 2 – Admin Logout from the Appo Calendar
+# Story 2 – Admin Logout from the MeetingBook
 
 ### Narrative:
 
 **As an** admin <br>
-**I want to be able to** logout from my Appo Calendar account <br>
+**I want to be able to** logout from my MeetingBook account <br>
 **So that** I can finish my work with the system <br>
 
 ### Acceptance Criteria:
