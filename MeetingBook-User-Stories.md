@@ -49,7 +49,9 @@
 **Then**  Admin should be logged out from the admin panel <br>
 **And** Admin  cannot manage her calendar
 
-<!--
+**TODO**: rewrite to user stories
+---
+
 ## Use case 1 - admin calendar management
 
 Пред-условия: админ залогинился.
@@ -139,7 +141,7 @@ same as (6) but sync is automatic (scheduled?)
 ## Use case 103 - event broadcasting
 
 Админ заходит в систему и может отправить приглашение в один из предложенных слотов всем проголосовавшим. 
--->
+
 
 # Links
 * https://dannorth.net/whats-in-a-story/ 
