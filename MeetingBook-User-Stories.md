@@ -115,14 +115,24 @@ Precondition: admin is logged in
 
 # Story 8 - guest can see the admin's calendar 
 
-**As an** guest 
+**As a** guest 
 
 **I want to be able to** open the shared link and see available slots in admin's calendar 
 
 **So that** see what is possible available time for the admin
 
-Precondition: link is valid
+Link must be valid. Guest can only see the events from one admin (the one that has created the respective link).
 
+
+# Story 9 - guest can book an event
+
+**As a** guest 
+
+**I want to be able to** chose an available time interval and book it 
+
+**So that** me and admin get notified by email (format compatible with google calendar)
+
+Link must be valid. Guest can only see the events from one admin (the one that has created the respective link).
 
 
 **TODO**: rewrite to user stories
