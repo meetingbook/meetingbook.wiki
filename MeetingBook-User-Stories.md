@@ -49,10 +49,8 @@
 **Then**  Admin should be logged out from the admin panel <br>
 **And** Admin  cannot manage her calendar
 
-**TODO**: rewrite to user stories
----
 
-## Story 3 - admin calendar visualization
+# Story 3 - admin calendar visualization
 
 **As an** admin
 **I want to be able to** see my time slots, and information about them (including status) in admin page 
@@ -61,7 +59,7 @@
 Precondition: admin is logged in
 
 
-## Story 4 - admin adds a new time slot
+# Story 4 - admin adds a new time slot
 
 **As an** admin 
 **I want to be able to** create a new time slot in my calendar 
@@ -70,7 +68,7 @@ Precondition: admin is logged in
 Precondition: admin is logged in
 
 
-## Story 5 - admin generates a link for a guest
+# Story 5 - admin generates a link for a guest
 
 **As an** admin 
 **I want to be able to** generate a shareable link to my calendar 
@@ -79,7 +77,7 @@ Precondition: admin is logged in
 Precondition: admin is logged in
 
 
-## Story 6 - admin can set expiration date for a link
+# Story 6 - admin can set expiration date for a link
 
 **As an** admin 
 **I want to be able to** set an expiration date for a link, 
@@ -90,7 +88,7 @@ Precondition: admin is logged in
 Precondition: admin is logged in
 
 
-## Story 7 - admin can edit time slots/events
+# Story 7 - admin can edit time slots/events
 
 **As an** admin 
 **I want to be able to** edit the existing event (delete, move), 
@@ -99,7 +97,7 @@ Precondition: admin is logged in
 Precondition: admin is logged in
 
 
-## Story 8 - guest can see the admin's calendar 
+# Story 8 - guest can see the admin's calendar 
 
 **As an** guest 
 **I want to be able to** open the shared link and see available slots in admin's calendar 
@@ -107,6 +105,10 @@ Precondition: admin is logged in
 
 Precondition: link is valid
 
+
+
+**TODO**: rewrite to user stories
+---
 
 ## Use case 2 - guest - booking
 
