@@ -52,17 +52,60 @@
 **TODO**: rewrite to user stories
 ---
 
-## Use case 1 - admin calendar management
+## Story 3 - admin calendar visualization
 
-Пред-условия: админ залогинился.
+**As an** admin
+**I want to be able to** see my time slots, and information about them (including status) in admin page 
+**So that** I can observe the current state of the calendar 
 
-Админ может видеть текущий свой календарь и статус всех слотов (свободно/знято)
+Precondition: admin is logged in
 
-Админ может выбрать свободный ивент и отредактировать/удалить его.
 
-Админ может добавить новый слот.
+## Story 4 - admin adds a new time slot
 
-Админ может сгенерировать ссылку на бронирование для гостя. Админ может задать временной интервал в течение которого ссылка действительна.
+**As an** admin 
+**I want to be able to** create a new time slot in my calendar 
+**So that** I can update my schedule with new events
+
+Precondition: admin is logged in
+
+
+## Story 5 - admin generates a link for a guest
+
+**As an** admin 
+**I want to be able to** generate a shareable link to my calendar 
+**So that** I can send the link to a guest
+
+Precondition: admin is logged in
+
+
+## Story 6 - admin can set expiration date for a link
+
+**As an** admin 
+**I want to be able to** set an expiration date for a link, 
+**So that** the link doesn't work after that date and the guest cannot see my calendar afterwards.
+
+(reason: privacy)
+
+Precondition: admin is logged in
+
+
+## Story 7 - admin can edit time slots/events
+
+**As an** admin 
+**I want to be able to** edit the existing event (delete, move), 
+**So that** I can change my schedule
+
+Precondition: admin is logged in
+
+
+## Story 8 - guest can see the admin's calendar 
+
+**As an** guest 
+**I want to be able to** open the shared link and see available slots in admin's calendar 
+**So that** see what is possible available time for the admin
+
+Precondition: link is valid
 
 
 ## Use case 2 - guest - booking
