@@ -135,6 +135,30 @@ Link must be valid. Guest can only see the events from one admin (the one that h
 Link must be valid. Guest can only see the events from one admin (the one that has created the respective link).
 
 
+# Story 10 – Admin can add avatar
+
+### Narrative:
+
+**As an** admin <br>
+**I want to be able to** add avatar in my MeetingBook account <br>
+**So that** I can change my avatar <br>
+
+### Acceptance Criteria:
+
+#### Scenario 1: Successful change avatar
+
+**Given** Admin selected img.png <br>
+**When**  Admin clicks Change_img button <br>
+**Then**  Admin see new avatar in admin account <br>
+  **And** Admin see a message about successful change
+
+#### Scenario 2: Faild change avatar
+
+**Given** Admin selected img.png <br>
+**When**  Admin clicks Change_img button <br>
+**Then**  Admin see an error message about fail <br>
+
+
 **TODO**: rewrite to user stories
 ---
 
