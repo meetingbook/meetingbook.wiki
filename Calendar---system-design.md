@@ -1,3 +1,41 @@
+# Basic concepts
+
+## Users
+* Admin (owner of a calendar)
+* Guests (who books a slot in the calendar)
+
+
+## Static data (assets)
+Images from the web interface
+
+## Data
+### Admin
+* password
+* admin's Email (== login) 
+* avatar (low prio)
+
+### time slots
+
+Represented as: https://github.com/meetingbook/meetingbook/issues/48 
+
+Each intervals has:
+* Start 
+* status
+* number of booking (if booked)
+* owner's id (admin id)
+
+Booking information for booked slots:
+* Guest's Email 
+* Name
+* Subject 
+
+### List of generated links 
+* link itself 
+* expiration date 
+* admin's Id
+
+
+
 # Pages description
 
 ## Landing page 
