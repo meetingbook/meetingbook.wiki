@@ -1,17 +1,36 @@
 # Frontend
 
-# Backend
+# REST API
 
-## endpoints:
+## For admin
 
-/admin  (+auth)
+    /login
 
-/admin/links - get post
+    /schedule
 
-/events - get post (+auth)
+    /schedule?admin_id=123&filter="status=free"
 
-/events/{id} - get post delete (+auth)
+    /schedule?admin_id=123&filter="status=booked"
 
-/bookings/1234567890 - get post
+Returns:
+    { “intervals”: [{ “start”:123, “end”:345, “booking”: { “name”: “dfs”, … } }....]
 
-id - some hash
+    /schedule?admin_id=12&week=2021-01-01
+
+    /schedule?admin_id=12&operation=add_interval&start=2021-02-02T10:00&end=2021-02-02T14:00
+
+## for Guest:
+
+/bookings/
+POST {"name": "bob", slots: [list of slots], link_id: "link_id"}
+Returns {"booking_id": 123, "status": "ok"}
+
+
+
+GET -> /calendars/{link_id}
+returns 
+    {
+        "intervals": [
+            {start: 2021}, {start: 2022}
+        ]
+    }
