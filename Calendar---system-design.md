@@ -71,7 +71,14 @@ Modal windows:
 
 ## Guest calendar page (accessible by a link from admin)
 
-## Modal window (or page) booking info (information from the guest + “book” button)
+Contains a calendar view for the available slots. The guest cannot see the slots booked by other guests.
+
+The guest can select a free slot and start booking it. 
+
+When the guest starts booking the BookingInfo modal window or page apprears.
+
+## Booking Info - modal window (or page) 
+* The guest enters information + “book” button
 * success/failure modal window
 
 ## Admin’s settings page
@@ -91,6 +98,7 @@ contains a list of links and buttons for deletion. As an extension we can implem
 
   
 ## Easter egg with cats
+tbd
 
 
 # Q&A
