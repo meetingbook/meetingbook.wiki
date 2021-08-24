@@ -115,7 +115,7 @@ A: In the admin’s page. In the top right corner. It’s a button to access the
 
 |endpoint   |      method, comments      | 
 |:----------|:-------------|
-| `/login`     |    GET or POST (?). TODO: define in flask-Auth ticket|  
+| `/login`     |    GET |  
 | `/schedule?admin_id=123&filter="status=free"` | GET to get free slots.  <br> Returns: `{ “intervals”: [{ “start”:123, “end”:345, “booking”: { “name”: “Bob Smith”, "id": booking_id… } }....]`
 | `/schedule?admin_id=123&filter="status=booked"` | GET to get booked slots
 | `/schedule?admin_id=12&week=2021-01-01` | GET to get slots for a given week
