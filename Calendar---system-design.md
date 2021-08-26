@@ -23,6 +23,7 @@ Each intervals has:
 * status
 * number of booking (if booked)
 * owner's id (admin id)
+* id (TODO: discuss)
 
 Intervals' time may overlap and can be duplicated. TODO: discuss. For example we can have at the same time:
 * intervals 10:00-11:00 and 10:30-11:30
