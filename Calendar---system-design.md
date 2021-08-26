@@ -24,7 +24,7 @@ Each intervals has:
 * number of booking (if booked)
 * owner's id (admin id)
 
-Intervals' time may overlap and can be duplicated. For example we can have at the same time:
+Intervals' time may overlap and can be duplicated. TODO: discuss. For example we can have at the same time:
 * intervals 10:00-11:00 and 10:30-11:30
 * 2 intervals 10:00-11:00 at the same time
 
