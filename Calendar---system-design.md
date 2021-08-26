@@ -119,11 +119,12 @@ A: In the admin’s page. In the top right corner. It’s a button to access the
 
 |endpoint   |      method, comments      | 
 |:----------|:-------------|
-| `/login`     |    GET |  
-| `/schedule?admin_id=123&filter="status=free"` | GET to get free slots.  <br> Returns: `{ “intervals”: [{ “start”:123, “end”:345, “booking”: { “name”: “Bob Smith”, "id": booking_id… } }....]`
+| `/login`     |    GET |  '"
+| `/schedule?admin_id=123&filter="status=free"` | GET to get free slots.  <br> Returns: `{ “intervals”: [{ "id": "as23dsaf", "start":123, "end":345, “booking”: { “name”: “Bob Smith”, "id": booking_id… } }....]`. <br> TODO: discuss interval id
 | `/schedule?admin_id=123&filter="status=booked"` | GET to get booked slots
 | `/schedule?admin_id=12&week=2021-01-01` | GET to get slots for a given week
-| `/schedule?admin_id=12&operation=add_interval&start=2021-02-02T10:00&end=2021-02-02T14:00` | POST to add a new interval
+| `/schedule?admin_id=12&start=2021-02-02T10:00&end=2021-02-02T14:00` | POST to add a new interval<br> Note: we don't need to pass `operation=add_interval` because POST method means "add". <br> TODO: discuss. <br> Returns an interval id.
+| `/schedule?admin_id=12&interval_id=34 | DELETE to remove an existing interval<br> Note: we don't need to pass `operation=add_interval` because POST method means "add"
 | `/admin/{admin_id}/avatar`     |   <b>not-discussed</b><br> GET+POST an endpoint for admin's avatar  |
 | `/admin/{admin_id}/password`     |    <b>not-discussed</b><br> POST sets new password  |
 | `/calendars/?admin_id=123`     |    <b>not-discussed</b><br> GET returns a list of links for a given admin |
