@@ -1,29 +1,15 @@
-[Original doc](https://docs.google.com/document/d/1UjXIIJC0nES3VmarM9mqg9W1C75WiDa3kUl_s_4WET4/edit)
+**Main system design document**: https://github.com/meetingbook/meetingbook/wiki/Calendar---system-design
 
+**Older docs (may be obsolete)**:
 
-
-У нас есть:
-Базовый UX дизайн - https://www.figma.com/file/v4PzZfR5VIoMWpxjIYQjZL/appointment-service-prototype-2?node-id=0%3A1
-Описание - https://docs.google.com/document/d/1_bhh6vftmFkZxfT-ir9VRvTq-6KR9VyL6ZbOVeHlU-I/edit#heading=h.9q0j1cjyc29w
+* [Original proposal](https://docs.google.com/document/d/1UjXIIJC0nES3VmarM9mqg9W1C75WiDa3kUl_s_4WET4/edit)
+* Базовый UX дизайн - https://www.figma.com/file/v4PzZfR5VIoMWpxjIYQjZL/appointment-service-prototype-2?node-id=0%3A1
+* Описание - https://docs.google.com/document/d/1_bhh6vftmFkZxfT-ir9VRvTq-6KR9VyL6ZbOVeHlU-I/edit#heading=h.9q0j1cjyc29w
  
+
+Admin panel is the first step of the development.
+
 В качестве первого шага для разработки проекта мы создаем панель администратора (далее админка) - инструмент, позволяющий управлять данными нашего сервиса без использования web-интерфейса.
-
-
-
-# Данные:
-Пароль админа (логин)?
-
-Слоты (свободные, занятые) ~~дискретные по 15 минут~~. UPD: slots are of the arbitrary length. they can be booked only completely. https://github.com/meetingbook/meetingbook/issues/48
-
-Информация о бронировании слотов для занятых слотов
-
-* Email гостя
-* ФИО
-* Тема
-
-Email админа
-
-** TODO: ** add image 
 
 
 ## Админка - операции:
