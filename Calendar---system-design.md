@@ -16,13 +16,17 @@ Images from the web interface
 
 ### time slots
 
-Represented as: https://github.com/meetingbook/meetingbook/issues/48 
+(or intervals)
 
 Each intervals has:
-* Start 
+* Start and end (and a duration naturally, see [issue](https://github.com/meetingbook/meetingbook/issues/48) for more info)
 * status
 * number of booking (if booked)
 * owner's id (admin id)
+
+Intervals' time may overlap and can be duplicated. For example we can have at the same time:
+* intervals 10:00-11:00 and 10:30-11:30
+* 2 intervals 10:00-11:00 at the same time
 
 Booking information for booked slots:
 * Guest's Email 
