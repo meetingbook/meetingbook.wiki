@@ -50,7 +50,12 @@ Booking information for booked slots:
 * Name
 * Subject (optional) 
 
-### List of generated links 
+### Generated link
+
+Admin can share the link to his calendar with a Guest to allow booking.
+
+Attributes of the link:
+ 
 * link itself 
 * expiration date 
 * admin's Id
