@@ -112,7 +112,9 @@ Q: Where do we use admin’s avatar?
 A: In the admin’s page. In the top right corner. It’s a button to access the settings page.
 
 
-# REST API
+# REST API - DRAFT
+
+This is just a draft. See [swagger definition](https://github.com/meetingbook/meetingbook/blob/main/backend/api/meetingbook.yaml) for the final API design.
 
 ## For Admin
 
