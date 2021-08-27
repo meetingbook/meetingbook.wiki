@@ -144,15 +144,6 @@ Link must be valid. Guest can only see the events from one admin (the one that h
 **So that** I can change my avatar <br>
 
 
-# Story 11 - admin can set booking settings
-
-**As a** admin 
-
-**I want to be able to** Set allowed  start time granularity and allowed duration for bookings  
-
-**So that** the guest can book time slots only according to the settings
-
-
 ### Acceptance Criteria:
 
 #### Scenario 1: Successful change avatar
@@ -169,8 +160,22 @@ Link must be valid. Guest can only see the events from one admin (the one that h
 **Then**  Admin see an error message about fail <br>
 
 
-**TODO**: rewrite to user stories
+
+# Story 11 - admin can set booking settings
+
+**As a** admin 
+
+**I want to be able to** Set allowed  start time granularity and allowed duration for bookings  
+
+**So that** the guest can book time slots only according to the settings
+
+
+
+
+
 ---
+
+**TODO**: rewrite to user stories
 
 ## Use case 2 - guest - booking
 
