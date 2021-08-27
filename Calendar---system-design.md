@@ -14,18 +14,21 @@ Images from the web interface
 * admin's Email (== login) 
 * avatar (low prio)
 
-### time slots
+### Time slot
 
-(or intervals)
+(or interval)
 
-Each intervals has:
-* Start and end (and a duration naturally, see [issue](https://github.com/meetingbook/meetingbook/issues/48) for more info)
+Each interval has:
+
+* Start and end time (and a duration naturally, see [issue](https://github.com/meetingbook/meetingbook/issues/48) for more info)
 * status (booked/available)
 * booking ID (if booked)
 * owner's ID (admin id)
 * ID
 
 Intervals of a given owner cannot intersect.
+
+TODO: how do we define repeated intervals (13:00-14:00 every second Thursday)?
 
 ### Booking settings
 
