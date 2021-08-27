@@ -132,7 +132,30 @@ Link must be valid. Guest can only see the events from one admin (the one that h
 
 **So that** me and admin get notified by email (format compatible with google calendar)
 
+
+
+## Scenario 1
+Guest selects a valid interval according to the allowed parameters. Corresponding free time slot is split into 3 parts:
+1) remaining free time before the booking time (becomes a new free slot, can be empty)
+2) booking time. Becomes a new booked time slot.
+3) remaining free time after the booking time (becomes a new free slot, can be empty)
+
+
+## Scenario 2
+Guest selects an invalid interval (not within the free time slot, or another booking happenned in the background for the same time)
+Then error is shown. Calendar is updated if needed.
+
+
+## Scenario 3
+Guest selects a valid interval but it doesn't comply with allowed settings (start time or duration is invalid)
+Then error is shown. 
+
+
+
+
+
 Link must be valid. Guest can only see the events from one admin (the one that has created the respective link).
+
 
 
 # Story 10 – Admin can add avatar
