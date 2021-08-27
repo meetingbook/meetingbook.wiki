@@ -91,12 +91,14 @@ Functions:
 * add slots, 
 * delete, 
 * view according to a filter, 
-* generate link, 
+* generate link,
+* set booking settings 
 * logout.
 
 Modal windows:
 * Modal window - deletion/cancellation confirmation
-* Modal windows with a generated link (like in doodle “share link”)
+* Modal window with a generated link (like in doodle “share link”)
+* Modal window/separate page/inline settings box where Admin can set booking start time granularity and allowed meeting durations.
 
 ## Guest calendar page (accessible by a link from admin)
 
