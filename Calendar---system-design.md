@@ -27,6 +27,23 @@ Each intervals has:
 
 Intervals of a given owner cannot intersect.
 
+### Booking settings
+
+#### Duration 
+Admin defines allowed duration for the bookings. 
+
+For example:
+There is a free slot 13:00 - 14:00 and admin allows only 30 min or 60 min meetings. Then the guest cannot book 15 or 45 min meeting within that time slot.
+
+#### Start time granularity
+
+Admin defines allowed start time granularity for the bookings.
+
+For example: Admin can set that the start of the meetings can be only at 15 and 45 minutes every hour. Then for a free time slot at 13:00-14:00 the guest can only book a meeting starting at 13:15 or 13:45.
+ 
+
+
+### Booking information
 
 Booking information for booked slots:
 * Guest's Email 
@@ -77,7 +94,7 @@ Modal windows:
 
 Contains a calendar view for the available slots. The guest cannot see the slots booked by other guests.
 
-The guest can select a free slot and start booking it. 
+The guest can select a free slot and book a sub-slot in it. The booked sub-slot must have a duration and start time according to the settings defined by admin. 
 
 When the guest starts booking the BookingInfo modal window or page apprears.
 
