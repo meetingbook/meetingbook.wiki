@@ -149,8 +149,9 @@ This is just a draft. See [swagger definition](https://github.com/meetingbook/me
 |endpoint   |      method, comments      | 
 |:----------|:-------------|
 | `/login`     |    GET |  '"
-| `/schedule?admin_id=123&filter="status=free"` | GET to get free slots.  <br> Returns: `{ “intervals”: [{ "id": "as23dsaf", "start":123, "end":345, “booking”: { “name”: “Bob Smith”, "id": booking_id… } }....]`. <br> TODO: discuss interval id
-| `/schedule?admin_id=123&filter="status=booked"` | GET to get booked slots
+| `/schedule?admin_id=123&filter="status=free"` | GET to get free slots.  <br> Returns: `{ “intervals”: [{ "id": "as23dsaf", "start":123, "end":345, “booking_id”: "Null" }....]`. <br> TODO: discuss interval id
+| `/schedule?admin_id=123&"booking_id"="24"` | GET to get information about guest which booked slots
+| `/schedule?admin_id=123&filter="status=booked"` | GET to get booked slots. <br> Returns: `{ “intervals”: [{ "id": "as23dsaf", "start":123, "end":345, “booking_id”: "24" }....]`
 | `/schedule?admin_id=12&week=2021-01-01` | GET to get slots for a given week
 | `/schedule?admin_id=12&day=2021-01-01` | GET to get slots for a given day
 | `/schedule?admin_id=12&start=2021-02-02T10:00&end=2021-02-02T14:00` | POST to add a new interval<br> Note: we don't need to pass `operation=add_interval` because POST method means "add". <br> TODO: discuss. <br> Returns an interval id.
