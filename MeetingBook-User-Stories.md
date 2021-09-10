@@ -2,6 +2,41 @@
 - Admin (calendar creator)
 - Guest (someone who makes an appointment)
 
+# Story 0 – Admin Sign up to the MeetingBook
+
+### Narrative:
+
+**As an** admin <br>
+**I want to be able to** sign up to MeetingBook service <br>
+**So that** I can create my account and start using MeetingBook <br>
+
+### Acceptance Criteria:
+
+#### Scenario 1: Successful Sign up
+
+**Given** Admin enters a email address in valid format <br>
+  **And** Admin enters a new password <br>
+  **And** Admin enters a new password again <br>
+**When**  Admin clicks Sign up button <br>
+**Then**  Admin should be redirected to login screen<br>
+
+#### Scenario 2: Failed sign up
+
+**Given** Admin enters an existing email address
+**When**  Admin clicks Sign up button <br>
+**Then**  Admin should **not** be registered <br>
+  **And** Admin see a error message "The user is already exist with the email <email>"
+
+#### Scenario 3: Failed sign up with passwords don't match
+
+**Given** Admin enters a valid email address
+  **And** Admin enters a valid password <br>
+  **And** Admin enters second password that doesn't match <br>
+**When**  Admin clicks Sign up button <br>
+**Then**  Admin should **not** be registered <br>
+  **And** Admin see a error message
+
+
 # Story 1 – Admin Logins to the MeetingBook
 
 ### Narrative:
