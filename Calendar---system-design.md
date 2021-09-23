@@ -21,7 +21,7 @@ Images from the web interface
 Each interval has:
 
 * Start and end time (and a duration naturally, see [issue](https://github.com/meetingbook/meetingbook/issues/48) for more info)
-* status (booked/available)
+* <s>status (booked/available)</s> - this property is virtual, maybe we make it real again later 
 * booking ID (if booked)
 * owner's ID (admin id)
 * ID
