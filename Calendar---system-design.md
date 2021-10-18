@@ -139,79 +139,21 @@ Q: Where do we use admin’s avatar?
 A: In the admin’s page. In the top right corner. It’s a button to access the settings page.
 
 
-# REST API - DRAFT
+# REST API
 
-This is just a draft. See [swagger definition](https://github.com/meetingbook/meetingbook/blob/main/backend/api/meetingbook.yaml) for the final API design.
+See [swagger definition](https://github.com/meetingbook/meetingbook/blob/main/backend/api/meetingbook.yaml) for the final API design.
 
-## For Admin
+## Ideas for the future endpoints
+
+### For Admin
 
 
 |endpoint   |      method, comments      | 
 |:----------|:-------------|
-| `/login`     |    GET |  '"
-| `/schedule?admin_id=12&start=2021-02-02T10:00&end=2021-02-02T14:00` | POST to add a new interval<br> Note: we don't need to pass `operation=add_interval` because POST method means "add". <br> TODO: discuss. <br> Returns an interval id.
-| `/schedule?admin_id=12&interval_id=34` | DELETE to remove an existing interval by id<br>
-| `/schedule?admin_id=12&interval_id=34` | PUT to update the interval by id<br> TODO: discuss
 | `/admin/{admin_id}/avatar`     |   <b>not-discussed</b><br> GET+POST an endpoint for admin's avatar  |
 | `/admin/{admin_id}/password`     |    <b>not-discussed</b><br> POST sets new password  |
-| `/calendars/?admin_id=123`     |    <b>not-discussed</b><br> GET returns a list of links for a given admin |
-| `/calendars/?admin_id=123`     |    <b>not-discussed</b><br>  POST creates a new link  |
 
 
-## For Guest
-
-
-<table class="tg">
-<thead>
-  <tr>
-    <th class="tg-0pky">endpoint</th>
-    <th class="tg-0pky">method, comments  </th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td class="tg-0pky">
-        `/bookings/`  
-    </td>
-    <td class="tg-0pky">
-        POST <code>{"name": "bob", slots: [list of slots], link_id: "link_id"}`</code>
-    </td>
-  </tr>
-
-  <tr>
-    <td class="tg-0pky">
-        `/bookings/{booking_id}`   
-    </td>
-    <td class="tg-0pky">
-        <b>not-discussed</b><br>
-        GET/PUT/DELETE to check and modify the existing booking. Booking ID can be stored as cookie in the guests browser. A link to the booking management can be sent together with the invitation via email. <br>
-        It can be better to use link_id to manage the corresponding bookings. 
-    </td>
-  </tr>
-
-
-
-  <tr>
-    <td class="tg-0pky">
-    `/calendars/{link_id}` 
-    </td>
-    <td class="tg-0pky">
-    GET  
-
-returns 
-<pre>
-    { 
-        "intervals": [
-            {start: 2021}, {start: 2022}
-        ]
-    }
-</pre>
-  </td>
-  </tr>
-
-
-</tbody>
-</table>
 
 
 
